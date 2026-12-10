@@ -1,1 +1,7 @@
-
+#include <iostream>
+using namepsace std;
+int main(){
+  Cout << "Helllo world!"<<endl;
+}
+return0;
+}
